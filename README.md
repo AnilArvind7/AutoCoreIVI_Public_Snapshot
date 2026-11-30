@@ -28,6 +28,15 @@ climate control, and an analog clock in a unified Android Automotive-style UI.
 
 *Infotainment home screen featuring vehicle status, navigation, and climate controls.*
 
+### Car Simulator
+
+The phone-based simulator generates vehicle-state updates for the IVI dashboard,
+including speed, gear, battery level, and vehicle controls.
+
+![AutoCore Car Simulator](./screenshots/car-simulator-dashboard.png)
+
+*Car Simulator — vehicle state visualization and speed control.*
+
 ## Demo architecture
 
 ```text
