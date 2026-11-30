@@ -66,7 +66,7 @@ The phone-based simulator generates real-time vehicle-state updates for the IVI 
       <br>
       <sub>Monitor vehicle speed, gear, battery level, and driving state.</sub>
     </td>
-    <td width="80%" align="center|top">
+    <td width="80%" align="center">
       <img src="./screenshots/aaos-dashboard-doors-open.png" alt="AutoCore IVI door controls" width="100%">
       <br>
       <strong>Individual Door Controls</strong>
