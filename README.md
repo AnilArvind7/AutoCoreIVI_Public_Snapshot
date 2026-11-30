@@ -59,7 +59,7 @@ The phone-based simulator generates real-time vehicle-state updates for the IVI 
 
 <table>
   <tr>
-    <td width="20%" align="center">
+    <td width="25%" align="center">
       <img src="./screenshots/car-simulator-door-controls.jpeg" alt="AutoCore Car Simulator dashboard" width="100%">
       <br>
       <strong>Vehicle State &amp; Instrument Cluster</strong>
