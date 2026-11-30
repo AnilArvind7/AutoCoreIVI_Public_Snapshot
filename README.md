@@ -33,11 +33,30 @@ climate control, and an analog clock in a unified Android Automotive-style UI.
 The phone-based simulator generates vehicle-state updates for the IVI dashboard,
 including speed, gear, battery level, and vehicle controls.
 
-<img src="./screenshots/car-simulator-dashboard.jpeg"
-     alt="AutoCore Car Simulator"
-     width="400">
+### Car Simulator
 
-*Car Simulator — vehicle state visualization and speed control.*
+The phone-based simulator generates vehicle-state updates for the IVI dashboard, including speed, gear, battery level, and vehicle controls.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./screenshots/car-simulator-dashboard.jpeg" alt="AutoCore Car Simulator dashboard" width="100%">
+      <br>
+      <strong>Car Simulator Dashboard</strong>
+      <br>
+      <em>Vehicle state visualization, speed control, and gear selection.</em>
+    </td>
+    <td align="center" width="50%">
+      <img src="./screenshots/car-simulator-controls.jpeg" alt="AutoCore Car Simulator vehicle controls" width="100%">
+      <br>
+      <strong>Vehicle Controls</strong>
+      <br>
+      <em>Ignition, headlights, climate control, and live gateway connection.</em>
+    </td>
+  </tr>
+</table>
+
+*Car Simulator — vehicle state visualization with speed and other vehicle controls.*
 
 ## Demo architecture
 
