@@ -34,31 +34,6 @@ The phone-based simulator generates vehicle-state updates for the IVI dashboard,
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="./screenshots/car-simulator-dashboard.jpeg" alt="AutoCore Car Simulator dashboard" width="100%">
-      <br>
-      <strong>Car Simulator Dashboard</strong>
-      <br>
-      <em>Vehicle state visualization, speed control, and gear selection.</em>
-    </td>
-    <td align="center" width="50%">
-      <img src="./screenshots/car-simulator-controls.jpeg" alt="AutoCore Car Simulator vehicle controls" width="100%">
-      <br>
-      <strong>Vehicle Controls</strong>
-      <br>
-      <em>Ignition, headlights, climate control, and live gateway connection.</em>
-    </td>
-  </tr>
-</table>
-
-*Car Simulator — vehicle state visualization with speed and other vehicle controls.*
-
-### Car Simulator
-
-The phone-based simulator generates vehicle-state updates for the IVI dashboard, including speed, gear, battery level, and vehicle controls.
-
-<table>
-  <tr>
     <td align="center" width="33%">
       <img src="./screenshots/car-simulator-dashboard.jpeg"
            alt="Car Simulator Dashboard"
@@ -89,9 +64,9 @@ The phone-based simulator generates vehicle-state updates for the IVI dashboard,
   </tr>
 </table>
 
-### Car Simulator
+### Vehicle Door Control
 
-The phone-based simulator generates real-time vehicle-state updates for the IVI dashboard, including speed, gear, battery level, ignition, headlights, and climate controls. It also supports individual door operation and Open All / Close All controls.
+Control individual vehicle doors or open and close all four doors simultaneously through the IVI dashboard. Real-time door status updates are reflected in the digital instrument cluster, providing an interactive demonstration of vehicle property control.
 
 <table>
   <tr>
@@ -112,6 +87,7 @@ The phone-based simulator generates real-time vehicle-state updates for the IVI 
   </tr>
 </table>
 
+*Individual door control, Open All / Close All operations, and real-time door status visualization.*
 
 ## Door Ajar Warning
 
