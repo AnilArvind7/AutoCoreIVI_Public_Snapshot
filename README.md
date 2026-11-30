@@ -150,6 +150,35 @@ The IVI dashboard supports switching between Simulation, AAOS, and Native vehicl
   </tr>
 </table>
 
+### Drive Mode (D) — Gear Selection</h3>
+
+The screenshots below show the AutoCore IVI system in Drive mode (D), across
+the mobile dashboard, center gear display, and digital speedometer.
+The selected gear is reflected consistently across the views.
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <strong>Mobile Dashboard</strong><br>
+      <img src="screenshots/mobile-drive.jpeg"
+           alt="Mobile dashboard in Drive mode"
+           width="220">
+    </td>
+    <td align="center" valign="top">
+      <strong>Center Gear Display</strong><br>
+      <img src="screenshots/center-box-drive.png"
+           alt="Center gear display showing Drive mode"
+           width="220">
+    </td>
+    <td align="center" valign="top">
+      <strong>Digital Speedometer</strong><br>
+      <img src="screenshots/speedometer-drive.png"
+           alt="Digital speedometer and gear selector in Drive mode"
+           width="220">
+    </td>
+  </tr>
+</table>
+
 ## Demo architecture
 
 ```text
