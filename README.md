@@ -236,13 +236,11 @@ The selected gear is reflected consistently across the views.
   </tr>
 </table>
 
-<h3>Gear Selection — Drive (D) &amp; Reverse (R)</h3>
+### Gear Selection — Drive (D) &amp; Reverse (R)
 
-<p>
-  These screenshots show AutoCore IVI gear selection in Drive and Reverse modes.
-  Each mode includes the mobile dashboard, center gear display, and digital
-  speedometer to show how the selected gear is reflected across the UI.
-</p>
+These screenshots show AutoCore IVI gear selection in Drive and Reverse modes.
+Each mode includes the mobile dashboard, center gear display, and digital
+speedometer to show how the selected gear is reflected across the UI.
 
 <table>
   <tr>
@@ -252,28 +250,28 @@ The selected gear is reflected consistently across the views.
   <tr>
     <td align="center" valign="top" rowspan="2">
       <strong>Mobile Dashboard</strong>
-      <p><em>Selection device: Circular gear selector</em></p>
+      <p><em>Car Simulator(Mobile): Circular gear selector</em></p>
       <img src="screenshots/mobile-drive.jpeg"
            alt="Mobile dashboard with Drive selected"
-           width="220">
+           width="250">
     </td>
     <td align="center" valign="top">
       <strong>Center Gear Display</strong>
-      <p><em>Selection device: Center gear-mode indicator</em></p>
+      <p><em>IVI Dashboard: Center gear-mode indicator</em></p>
       <img src="screenshots/center-box-drive.png"
            alt="Center gear display showing Drive mode"
            width="220">
     </td>
     <td align="center" valign="top" rowspan="2">
       <strong>Mobile Dashboard</strong>
-      <p><em>Selection device: Circular gear selector</em></p>
+      <p><em>Car Simulator(Mobile): Circular gear selector</em></p>
       <img src="screenshots/mobile-reverse.jpeg"
            alt="Mobile dashboard with Reverse selected"
            width="220">
     </td>
     <td align="center" valign="top">
       <strong>Center Gear Display</strong>
-      <p><em>Selection device: Center gear-mode indicator</em></p>
+      <p><em>IVI Dashboard: Center gear-mode indicator</em></p>
       <img src="screenshots/center-box-reverse.png"
            alt="Center gear display showing Reverse mode"
            width="220">
@@ -282,14 +280,14 @@ The selected gear is reflected consistently across the views.
   <tr>
     <td align="center" valign="top">
       <strong>Digital Speedometer</strong>
-      <p><em>Selection device: Horizontal P-R-N-D gear selector</em></p>
+      <p><em>IVI Dashboard: Horizontal P-R-N-D gear selector</em></p>
       <img src="screenshots/speedometer-drive.png"
            alt="Digital speedometer with Drive selected"
            width="220">
     </td>
     <td align="center" valign="top">
       <strong>Digital Speedometer</strong>
-      <p><em>Selection device: Horizontal P-R-N-D gear selector</em></p>
+      <p><em>IVI Dashboard: Horizontal P-R-N-D gear selector</em></p>
       <img src="screenshots/speedometer-reverse.png"
            alt="Digital speedometer with Reverse selected"
            width="220">
