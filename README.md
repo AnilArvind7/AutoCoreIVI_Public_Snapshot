@@ -39,7 +39,7 @@ The phone-based simulator generates vehicle-state updates for the IVI dashboard,
            alt="Car Simulator Dashboard"
            width="100%">
       <br>
-      <strong>Dashboard</strong>
+      <strong>Speed Control</strong>
       <br>
       <em>Speedometer, speed control, and vehicle state.</em>
     </td>
@@ -111,6 +111,8 @@ AutoCore IVI demonstrates vehicle-door monitoring with synchronized visual feedb
     </td>
   </tr>
 </table>
+
+*Real-time door-ajar warning displayed on the digital instrument cluster, highlighting the open door and alerting the driver to its status.*
 
 ## Demo architecture
 
