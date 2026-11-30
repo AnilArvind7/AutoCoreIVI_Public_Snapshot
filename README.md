@@ -253,7 +253,7 @@ speedometer to show how the selected gear is reflected across the UI.
       <p><em>Car Simulator(Mobile): Circular gear selector</em></p>
       <img src="screenshots/mobile-drive.jpeg"
            alt="Mobile dashboard with Drive selected"
-           width="250">
+           width="220">
     </td>
     <td align="center" valign="top">
       <strong>Center Gear Display</strong>
