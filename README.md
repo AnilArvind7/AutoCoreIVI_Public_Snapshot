@@ -114,6 +114,42 @@ AutoCore IVI demonstrates vehicle-door monitoring with synchronized visual feedb
 
 *Real-time door-ajar warning displayed on the digital instrument cluster, highlighting the open door and alerting the driver to its status.*
 
+### Vehicle State Selector
+
+The IVI dashboard supports switching between Simulation, AAOS, and Native vehicle data sources. This feature allows users to select the active vehicle-state provider and observe how the digital instrument cluster responds to different data sources.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./screenshots/vehicle-source-selector.png"
+           alt="Vehicle Source Selector"
+           width="100%">
+      <br>
+      <strong>Vehicle Source Selector</strong>
+      <br>
+      <em>Select between Simulation, AAOS, and Native vehicle data sources.</em>
+    </td>
+    <td align="center" width="33%">
+      <img src="./screenshots/vehicle-state-simulation.png"
+           alt="Simulation Vehicle State"
+           width="100%">
+      <br>
+      <strong>Simulation Mode</strong>
+      <br>
+      <em>Vehicle state displayed using the Simulation data source.</em>
+    </td>
+    <td align="center" width="33%">
+      <img src="./screenshots/vehicle-state-aaos.png"
+           alt="AAOS Vehicle State"
+           width="100%">
+      <br>
+      <strong>AAOS Mode</strong>
+      <br>
+      <em>Vehicle state displayed using the AAOS data source.</em>
+    </td>
+  </tr>
+</table>
+
 ## Demo architecture
 
 ```text
