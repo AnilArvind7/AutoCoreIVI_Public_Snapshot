@@ -76,6 +76,30 @@ The phone-based simulator generates real-time vehicle-state updates for the IVI 
   </tr>
 </table>
 
+
+## Door Ajar Warning
+
+AutoCore IVI demonstrates vehicle-door monitoring with synchronized visual feedback across the digital instrument cluster and infotainment interface. Opening an individual door triggers a corresponding warning on the cluster and updates the door-control interface.
+
+<table>
+  <tr>
+    <td align="center" width="80%">
+      <img src="./screenshots/aaos-door-ajar-warning.png" alt="Digital instrument cluster displaying a front-right door ajar warning" width="100%">
+      <br>
+      <strong>Digital Instrument Cluster</strong>
+      <br>
+      <em>Front-right door ajar warning displayed on the instrument cluster.</em>
+    </td>
+    <td align="center" width="25%">
+      <img src="./screenshots/ivi-door-controls-ajar.jpeg" alt="IVI Controls interface showing the partially open front-right door" width="100%">
+      <br>
+      <strong>IVI Door Controls</strong>
+      <br>
+      <em>Door-control interface reflecting the partially open vehicle door.</em>
+    </td>
+  </tr>
+</table>
+
 ## Demo architecture
 
 ```text
