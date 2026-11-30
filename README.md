@@ -19,6 +19,15 @@ gear selection, and vehicle status indicators.
 *Digital instrument cluster displaying simulated vehicle data, battery charge,
 speed, gear position, and vehicle status.*
 
+### Infotainment Dashboard
+
+The infotainment interface combines vehicle visualization, navigation,
+climate control, and an analog clock in a unified Android Automotive-style UI.
+
+![AutoCore IVI Infotainment Dashboard](./screenshots/aaos-infotainment-dashboard.png)
+
+*Infotainment home screen featuring vehicle status, navigation, and climate controls.*
+
 ## Demo architecture
 
 ```text
