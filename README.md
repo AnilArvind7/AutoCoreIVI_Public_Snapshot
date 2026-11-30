@@ -197,7 +197,7 @@ The selected gear is reflected consistently across the views.
   <tr>
     <td align="center" valign="top" rowspan="2">
       <strong>Mobile Dashboard</strong><br><br>
-      <img src="screenshots/mobile-drive.png"
+      <img src="screenshots/mobile-drive.jpeg"
            alt="Mobile dashboard in Drive mode"
            width="220">
     </td>
@@ -209,7 +209,7 @@ The selected gear is reflected consistently across the views.
     </td>
     <td align="center" valign="top" rowspan="2">
       <strong>Mobile Dashboard</strong><br><br>
-      <img src="screenshots/mobile-reverse.png"
+      <img src="screenshots/mobile-reverse.jpeg"
            alt="Mobile dashboard in Reverse mode"
            width="220">
     </td>
