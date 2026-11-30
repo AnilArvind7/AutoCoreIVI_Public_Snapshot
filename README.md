@@ -158,23 +158,25 @@ The selected gear is reflected consistently across the views.
 
 <table>
   <tr>
-    <td align="center" valign="top">
-      <strong>Mobile Dashboard</strong><br>
-      <img src="screenshots/mobile-drive.jpeg"
+    <td align="center" valign="top" rowspan="2">
+      <strong>Mobile Dashboard</strong><br><br>
+      <img src="screenshots/mobile-drive.png"
            alt="Mobile dashboard in Drive mode"
-           width="220">
+           width="300">
     </td>
     <td align="center" valign="top">
-      <strong>Center Gear Display</strong><br>
+      <strong>Center Gear Display</strong><br><br>
       <img src="screenshots/center-box-drive.png"
            alt="Center gear display showing Drive mode"
-           width="220">
+           width="300">
     </td>
+  </tr>
+  <tr>
     <td align="center" valign="top">
-      <strong>Digital Speedometer</strong><br>
+      <strong>Digital Speedometer</strong><br><br>
       <img src="screenshots/speedometer-drive.png"
-           alt="Digital speedometer and gear selector in Drive mode"
-           width="220">
+           alt="Digital speedometer showing Drive mode"
+           width="300">
     </td>
   </tr>
 </table>
