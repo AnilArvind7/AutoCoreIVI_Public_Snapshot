@@ -6,6 +6,19 @@ AutoCore IVI is a portfolio project for exploring vehicle-data flows and Android
 
 > **Scope note:** This is an application-level learning/demo project. The Mock VHAL is implemented in app code; the native C++ store is app-local; and the AAOS path is a client that reads properties through the Android Car API where a compatible AAOS environment and permissions are available. This repository is not a full AOSP/AAOS build, a production VHAL implementation, or a connection to physical vehicle hardware.
 
+## Screenshots
+
+### Digital Instrument Cluster
+
+AutoCore IVI features an Android Automotive-style digital instrument cluster
+with real-time vehicle-state visualization, battery monitoring, speed display,
+gear selection, and vehicle status indicators.
+
+![AutoCore IVI Digital Instrument Cluster](./screenshots/aaos-digital-instrument-cluster.png)
+
+*Digital instrument cluster displaying simulated vehicle data, battery charge,
+speed, gear position, and vehicle status.*
+
 ## Demo architecture
 
 ```text
