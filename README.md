@@ -55,6 +55,42 @@ The phone-based simulator generates vehicle-state updates for the IVI dashboard,
 
 ### Car Simulator
 
+The phone-based simulator generates vehicle-state updates for the IVI dashboard, including speed, gear, battery level, and vehicle controls.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="./screenshots/car-simulator-dashboard.jpeg"
+           alt="Car Simulator Dashboard"
+           width="100%">
+      <br>
+      <strong>Dashboard</strong>
+      <br>
+      <em>Speedometer, speed control, and vehicle state.</em>
+    </td>
+    <td align="center" width="33%">
+      <img src="./screenshots/car-simulator-gear-battery.jpeg"
+           alt="Car Simulator Gear and Battery"
+           width="100%">
+      <br>
+      <strong>Gear & Battery</strong>
+      <br>
+      <em>Gear selection, battery status, and vehicle state.</em>
+    </td>
+    <td align="center" width="33%">
+      <img src="./screenshots/car-simulator-controls.jpeg"
+           alt="Car Simulator Vehicle Controls"
+           width="100%">
+      <br>
+      <strong>Vehicle Controls</strong>
+      <br>
+      <em>Ignition, headlights, climate control, and gateway connection.</em>
+    </td>
+  </tr>
+</table>
+
+### Car Simulator
+
 The phone-based simulator generates real-time vehicle-state updates for the IVI dashboard, including speed, gear, battery level, ignition, headlights, and climate controls. It also supports individual door operation and Open All / Close All controls.
 
 <table>
