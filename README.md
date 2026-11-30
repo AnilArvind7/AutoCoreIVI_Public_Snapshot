@@ -90,7 +90,7 @@ AutoCore IVI demonstrates vehicle-door monitoring with synchronized visual feedb
       <br>
       <em>Front-right door ajar warning displayed on the instrument cluster.</em>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="30%">
       <img src="./screenshots/ivi-door-controls-ajar.jpeg" alt="IVI Controls interface showing the partially open front-right door" width="100%">
       <br>
       <strong>IVI Door Controls</strong>
