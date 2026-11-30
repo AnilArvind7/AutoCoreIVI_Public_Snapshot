@@ -58,6 +58,30 @@ The phone-based simulator generates vehicle-state updates for the IVI dashboard,
 
 *Car Simulator — vehicle state visualization with speed and other vehicle controls.*
 
+
+### Car Simulator
+
+The phone-based simulator generates real-time vehicle-state updates for the IVI dashboard, including speed, gear, battery level, ignition, headlights, and climate controls. It also supports individual door operation and Open All / Close All controls.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./screenshots/car-simulator-door-controls.jpeg" alt="AutoCore Car Simulator dashboard" width="100%">
+      <br>
+      <strong>Vehicle State &amp; Instrument Cluster</strong>
+      <br>
+      <sub>Monitor vehicle speed, gear, battery level, and driving state.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./screenshots/aaos-dashboard-doors-open.png" alt="AutoCore IVI door controls" width="100%">
+      <br>
+      <strong>Individual Door Controls</strong>
+      <br>
+      <sub>Control individual doors or operate all four doors together.</sub>
+    </td>
+  </tr>
+</table>
+
 ## Demo architecture
 
 ```text
